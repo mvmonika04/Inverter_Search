@@ -1,0 +1,1 @@
+" An embedded system is a computerized system that is purpose-built for its application "

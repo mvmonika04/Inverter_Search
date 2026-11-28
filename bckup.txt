@@ -1,0 +1,11 @@
+#0 ,a ,1,file1.txt,1#
+#0 ,application" ,1,file1.txt,1#
+#2 ,computerized ,1,file1.txt,1#
+#4 ,embedded ,1,file1.txt,1#
+#5 ,for ,1,file1.txt,1#
+#8 ,is ,1,file1.txt,2#
+#8 ,its ,1,file1.txt,1#
+#15 ,purpose-built ,1,file1.txt,1#
+#18 ,system ,1,file1.txt,2#
+#19 ,that ,1,file1.txt,1#
+#26 ,"An ,1,file1.txt,1#
